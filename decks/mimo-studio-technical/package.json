@@ -1,0 +1,12 @@
+{
+  "name": "mimo-studio-technical-deck",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Behind the scenes of Mimo Studio — technical PowerPoint",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
